@@ -1,0 +1,11 @@
+employee_id,first_name,last_name,gender,,email,phone_number,department,job_title,,salary,employment_type,location,manager_id
+101,Amit,Sharma,Male,,amit.sharma@email.com,9876543210,IT,Data Engineer,,750000,Full-time,Pune,201
+102,Neha,Verma,Female,,neha.verma@email.com,9123456780,HR,HR Analyst,,550000,Full-time,Mumbai,202
+103,Rahul,Mehta,Male,,rahul.mehta@email.com,9988776655,Finance,Financial Analyst,,700000,Contract,Bangalore,203
+104,Priya,Kulkarni,Female,,priya.k@email.com,9012345678,IT,BI Developer,,680000,Full-time,Pune,201
+105,Rohit,Patil,Male,,rohit.p@email.com,9898989898,Sales,Sales Executive,,520000,Full-time,Mumbai,204
+106,Anjali,Deshmukh,Female,,anjali.d@email.com,9876501234,Marketing,Marketing Analyst,,600000,Full-time,Nagpur,205
+107,Kunal,Joshi,Male,,kunal.j@email.com,9765432109,IT,Cloud Analyst,,820000,Full-time,Bangalore,201
+108,Sneha,Iyer,Female,,sneha.i@email.com,9001122334,Finance,Accounts Executive,,480000,Contract,Chennai,203
+109,Vikas,Rao,Male,,vikas.r@email.com,8899776655,Operations,Operations Analyst,,610000,Full-time,Hyderabad,206
+110,Pooja,Nair,Female,,pooja.n@email.com,9112233445,HR,Recruiter,,540000,Full-time,Kochi,202
